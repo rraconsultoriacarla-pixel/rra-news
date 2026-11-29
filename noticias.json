@@ -1,11 +1,43 @@
 [
     {
         "category": "Dicas",
+        "title": "Despesas pessoais dos sócios na empresa geram riscos fiscais",
+        "summary": "Pagamentos particulares com recursos da empresa podem ser reclassificados como remuneração ou distribuição de lucros e gerar impostos, multas e ajustes contábeis.\n              Lei...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81253/despesas-pessoais-dos-socios-na-empresa-geram-riscos-fiscais/",
+        "id": 1
+    },
+    {
+        "category": "Dicas",
+        "title": "13º salário maior em 2026? Nova regra do IR reduz descontos sobre o pagamento",
+        "summary": "Entenda como o novo redutor do Imposto de Renda afeta o 13º salário de 2026, quem tem direito ao benefício e como ficam os descontos e prazos.\n              Leia mais em https://ww...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81162/13o-salario-maior-em-2026-nova-regra-do-ir-reduz-descontos-sobre-o-pagamento/",
+        "id": 2
+    },
+    {
+        "category": "Reforma Tributária",
+        "title": "Reforma tributária: 5 medidas para empresas se prepararem para 2027",
+        "summary": "CBS começa a ser cobrada em 2027 e exige revisão de preços, fornecedores, contratos, imóveis e informações fiscais das empresas.\n              Leia mais em https://www.contabeis.co...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81221/reforma-tributaria-5-medidas-para-empresas-se-prepararem-para-2027/",
+        "id": 3
+    },
+    {
+        "category": "Dicas",
+        "title": "IRPJ e CSLL: segunda quota vence nesta segunda-feira (30)",
+        "summary": "Segunda quota do IRPJ e da CSLL do terceiro trimestre vence em 30 de novembro. Veja quem deve pagar, juros aplicáveis e cuidados com o Darf.\n              Leia mais em https://www....",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81216/irpj-e-csll-segunda-quota-vence-nesta-segunda-feira-30/",
+        "id": 4
+    },
+    {
+        "category": "Dicas",
         "title": "MEI: veja o que organizar para começar 2027 em dia",
         "summary": "Novo limite de faturamento, opção pelo Simei e obrigações fiscais exigem atenção dos microempreendedores antes de janeiro.\n              Leia mais em https://www.contabeis.com.br/n...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81252/mei-veja-o-que-organizar-para-comecar-2027-em-dia/",
-        "id": 1
+        "id": 5
     },
     {
         "category": "Dicas",
@@ -13,7 +45,7 @@
         "summary": "Foto: Jakub Żerdzicki / Unsplash · Licença UnsplashEmpresa que aluga imóvel de mais de um proprietário deve calcular o IRRF por beneficiário. Veja como conferir contrato, rateio e ...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81215/irrf-sobre-aluguel-como-calcular-com-dois-proprietarios/",
-        "id": 2
+        "id": 6
     },
     {
         "category": "Reforma Tributária",
@@ -21,7 +53,7 @@
         "summary": "Lei Complementar 239/2026 prevê limites para compensação de créditos federais e pode exigir mudanças no planejamento financeiro das empresas.\n              Leia mais em https://www...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81220/creditos-tributarios-nova-lei-pode-limitar-compensacoes-em-2027/",
-        "id": 3
+        "id": 7
     },
     {
         "category": "Contábil",
@@ -29,7 +61,7 @@
         "summary": "Anuidade CRC 2027 terá reajuste e descontos para pagamento antecipado, adesão ao Domicílio Eletrônico e profissionais recém-registrados.\n              Leia mais em https://www.cont...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81163/anuidade-2027-do-cfc-veja-como-garantir-descontos/",
-        "id": 4
+        "id": 8
     },
     {
         "category": "Dicas",
@@ -37,7 +69,7 @@
         "summary": "Entenda como a reforma tributária afeta SAFs e associações esportivas e quais fatores fiscais, financeiros e de governança pesam na escolha.\n              Leia mais em https://www....",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81179/safs-e-associacoes-diferencas-na-tributacao-dos-clubes/",
-        "id": 5
+        "id": 9
     },
     {
         "category": "Dicas",
@@ -45,7 +77,7 @@
         "summary": "Receita Federal determina que vendas de automóveis da mesma natureza no mês sejam somadas para verificar o limite de R$ 35 mil.\n              Leia mais em https://www.contabeis.com...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81250/venda-de-veiculos-limite-de-isencao-do-irpf-e-somado/",
-        "id": 6
+        "id": 10
     },
     {
         "category": "Dicas",
@@ -53,7 +85,7 @@
         "summary": "Sefaz-SP esclarece em quais operações o DANFE eletrônico pode substituir a versão impressa durante o transporte de mercadorias.\n              Leia mais em https://www.contabeis.com...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81242/danfe-digital-quando-a-impressao-pode-ser-dispensada-em-sp/",
-        "id": 7
+        "id": 11
     },
     {
         "category": "Dicas",
@@ -61,7 +93,7 @@
         "summary": "Receber uma subvenção não basta para reconhecer receita. Veja os critérios do CPC 07 e das normas para PMEs e os cuidados no fechamento contábil.\n              Leia mais em https:/...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81254/subvencao-governamental-quando-reconhecer-a-receita/",
-        "id": 8
+        "id": 12
     },
     {
         "category": "Reforma Tributária",
@@ -69,7 +101,7 @@
         "summary": "Foto: Towfiqu barbhuiya / Unsplash · Licença UnsplashPGE-ES estende até 23 de dezembro o prazo para contribuintes habilitados concluírem a adesão à negociação de débitos de ICMS.\n ...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81239/icms-es-prorroga-adesao-a-transacao-tributaria-ate-dezembro/",
-        "id": 9
+        "id": 13
     },
     {
         "category": "Dicas",
@@ -77,7 +109,7 @@
         "summary": "Receita Federal esclareceu que o imposto sobre dividendos pagos ao exterior vence no próprio dia do fato gerador; para residentes, prazo é no mês seguinte.\n              Leia mais ...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81249/dividendos-veja-os-prazos-do-irrf-para-residentes-e-nao-residentes/",
-        "id": 10
+        "id": 14
     },
     {
         "category": "Dicas",
@@ -85,38 +117,6 @@
         "summary": "Decisão reconhece dedutibilidade da PLR de diretores celetistas no cálculo do IRPJ e da CSLL, mas tema ainda divide o conselho.\n              Leia mais em https://www.contabeis.com...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81247/carf-permite-deduzir-plr-paga-a-diretores-empregados/",
-        "id": 11
-    },
-    {
-        "category": "Dicas",
-        "title": "Gorjetas no Simples: entram na receita tributável?",
-        "summary": "Entenda a exclusão das gorjetas repassadas aos empregados da base do Simples, a orientação vinculante da Receita e os cuidados na apuração.\n              Leia mais em https://www.c...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81248/gorjetas-no-simples-entram-na-receita-tributavel/",
-        "id": 12
-    },
-    {
-        "category": "Dicas",
-        "title": "CPRB: retenção na NFe contribuição da empresa têm cálculos diferentes",
-        "summary": "Entenda por que a retenção previdenciária de 3,5% ou 11% na nota fiscal não corresponde ao cálculo da CPRB devida pela prestadora.\n              Leia mais em https://www.contabeis....",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81237/cprb-retencao-na-nfe-contribuicao-da-empresa-tem-calculos-diferentes/",
-        "id": 13
-    },
-    {
-        "category": "Dicas",
-        "title": "Simples Nacional: fim do regime de caixa exige atenção em 2027",
-        "summary": "A partir de janeiro, receitas serão tributadas pelo faturamento, mesmo sem recebimento; regra de transição exige atenção aos valores pendentes em 2026.\n              Leia mais em h...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81245/simples-nacional-fim-do-regime-de-caixa-exige-atencao-em-2027/",
-        "id": 14
-    },
-    {
-        "category": "Dicas",
-        "title": "Juros de empréstimos: quando são custo ou despesa",
-        "summary": "Veja quando os juros de empréstimos integram o custo de um ativo, quando vão para despesa e por que a norma contábil adotada muda esse tratamento.\n              Leia mais em https:...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81244/juros-de-emprestimos-quando-sao-custo-ou-despesa/",
         "id": 15
     },
     {
