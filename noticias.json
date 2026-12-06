@@ -1,11 +1,43 @@
 [
     {
+        "category": "Fiscal",
+        "title": "Comissão de vendas: cálculo e lançamento na folha",
+        "summary": "Foto: Daniel Dan / Unsplash · Licença UnsplashVeja como calcular e pagar comissões de vendas, conferir o DSR e lançar as rubricas no eSocial, com atenção aos encargos e à transição...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81488/comissao-de-vendas-calculo-e-lancamento-na-folha/",
+        "id": 1
+    },
+    {
+        "category": "Dicas",
+        "title": "Férias coletivas: empresas devem cumprir prazos e regras da CLT no fim do ano",
+        "summary": "Empresas que concederem férias coletivas no fim do ano devem observar prazos de comunicação, duração mínima dos períodos e regras de pagamento previstas na CLT.\n              Leia ...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81478/ferias-coletivas-empresas-devem-cumprir-prazos-e-regras-da-clt-no-fim-do-ano/",
+        "id": 2
+    },
+    {
+        "category": "Dicas",
+        "title": "Doações de Natal: recibo garante desconto no IRPF?",
+        "summary": "Saiba quando doações de Natal podem reduzir o IRPF, por que o recibo não basta e o que conferir antes de contribuir para fundos incentivados.\n              Leia mais em https://www...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81475/doacoes-de-natal-recibo-garante-desconto-no-irpf/",
+        "id": 3
+    },
+    {
+        "category": "Reforma Tributária",
+        "title": "Contabilidades enfrentam dificuldades na contratação para Reforma Tributária",
+        "summary": "Pesquisa aponta dificuldade de contratação em 87% dos escritórios de São Paulo e mostra como a Reforma Tributária afeta equipes e salários.\n              Leia mais em https://www.c...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81371/contabilidades-enfrentam-dificuldades-na-contratacao-para-reforma-tributaria/",
+        "id": 4
+    },
+    {
         "category": "Dicas",
         "title": "42 horas semanais: quantas horas por dia na escala 5x2?",
         "summary": "Veja como dividir 42 horas semanais, converter 8,4 em 8h24 e calcular a saída com intervalo. Entenda as condições da regra de transição.\n              Leia mais em https://www.cont...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81487/42-horas-semanais-quantas-horas-por-dia-na-escala-5x2/",
-        "id": 1
+        "id": 5
     },
     {
         "category": "Reforma Tributária",
@@ -13,7 +45,7 @@
         "summary": "Receita Federal, PF e MPF investigam esquema de créditos inexistentes que envolveu 664 clientes e movimentou mais de R$ 400 milhões.\n              Leia mais em https://www.contabei...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81476/operacao-apura-fraude-de-r-282-mi-em-compensacoes-tributarias/",
-        "id": 2
+        "id": 6
     },
     {
         "category": "Fiscal",
@@ -21,7 +53,7 @@
         "summary": "Veja quais pessoas físicas estão sujeitas ao CNPJ em 2027, as condições para nanoempreendedores e outras dispensas previstas nas regras do IBS e da CBS.\n              Leia mais em ...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81474/cnpj-em-2027-quem-deve-se-cadastrar-e-quais-sao-as-dispensas/",
-        "id": 3
+        "id": 7
     },
     {
         "category": "Reforma Tributária",
@@ -29,7 +61,7 @@
         "summary": "Reforma tributária desafia empresas a revisar caixa, contratos, sistemas e processos; veja os pontos de atenção para a transição.\n              Leia mais em https://www.contabeis.c...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81372/reforma-tributaria-exige-preparo-alem-da-area-fiscal/",
-        "id": 4
+        "id": 8
     },
     {
         "category": "Reforma Tributária",
@@ -37,7 +69,7 @@
         "summary": "Aposentado que mora sozinho e recebe um salário mínimo pode não ter direito ao cashback da reforma tributária por superar o limite de renda por pessoa.\n              Leia mais em h...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81498/cashback-da-reforma-aposentado-sozinho-pode-ficar-de-fora/",
-        "id": 5
+        "id": 9
     },
     {
         "category": "Dicas",
@@ -45,7 +77,7 @@
         "summary": "CNPJ técnico será exigido de profissionais autônomos contribuintes do IBS e da CBS a partir de 2027. Veja quem deve emitir nota fiscal e como se preparar.\n              Leia mais e...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81493/cnpj-tecnico-veja-regras-para-profissionais-autonomos/",
-        "id": 6
+        "id": 10
     },
     {
         "category": "Reforma Tributária",
@@ -53,7 +85,7 @@
         "summary": "Veja cinco medidas para preparar a empresa para a reforma tributária em 2027, revisar contratos e preços, organizar créditos e ajustar o fluxo de caixa.\n              Leia mais em ...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81486/reforma-tributaria-5-cuidados-para-empresas-em-2027/",
-        "id": 7
+        "id": 11
     },
     {
         "category": "Reforma Tributária",
@@ -61,7 +93,7 @@
         "summary": "Reforma Tributária pode alterar custos, contratos e operações de importação e exportação de tecnologia com o avanço do IVA Dual a partir de 2027.\n              Leia mais em https:/...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81466/reforma-tributaria-muda-operacoes-de-tecnologia-em-2027/",
-        "id": 8
+        "id": 12
     },
     {
         "category": "Dicas",
@@ -69,7 +101,7 @@
         "summary": "Cadastro será obrigatório em 2027 para produtores enquadrados como contribuintes do IBS e da CBS, conforme critérios de faturamento e opção tributária.\n              Leia mais em h...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81501/go-produtor-rural-pessoa-fisica-ja-pode-solicitar-inscricao-no-cnpj/",
-        "id": 9
+        "id": 13
     },
     {
         "category": "Dicas",
@@ -77,7 +109,7 @@
         "summary": "Proposta prevê fiscalização específica pelo Cade, critérios para classificar grandes plataformas e obrigações relacionadas à concorrência digital.\n              Leia mais em https:...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81500/camara-aprova-projeto-que-cria-regras-para-big-techs-no-brasil/",
-        "id": 10
+        "id": 14
     },
     {
         "category": "Dicas",
@@ -85,38 +117,6 @@
         "summary": "aiba quais documentos reunir e como conciliar operações de forex no exterior antes de preparar a declaração anual de Imposto de Renda.\n              Leia mais em https://www.contab...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81435/como-preparar-registros-de-forex-e-derivativos-no-exterior-para-o-ir/",
-        "id": 11
-    },
-    {
-        "category": "Dicas",
-        "title": "PGFN vai retirar 145 mil cobranças fiscais da Justiça Estadual",
-        "summary": "Dívidas somam R$ 135 bilhões, mas continuarão sendo cobradas por meios extrajudiciais, como protesto e negativação.\n              Leia mais em https://www.contabeis.com.br/noticias...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81499/pgfn-vai-retirar-145-mil-cobrancas-fiscais-da-justica-estadual/",
-        "id": 12
-    },
-    {
-        "category": "Fiscal",
-        "title": "Pacote fiscal: o que está em debate na segunda etapa",
-        "summary": "Emendas, Previdência, BPC e tributação de big techs aparecem nas negociações do pacote fiscal. Veja as propostas e o que já foi aprovado.\n              Leia mais em https://www.con...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81484/pacote-fiscal-o-que-esta-em-debate-na-segunda-etapa/",
-        "id": 13
-    },
-    {
-        "category": "Dicas",
-        "title": "8 de dezembro é feriado em 13 capitais; confira as regras",
-        "summary": "Data terá feriado religioso em 13 capitais e também marca o Dia da Justiça, com folga para órgãos do Judiciário federal.\n              Leia mais em https://www.contabeis.com.br/not...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81497/8-de-dezembro-e-feriado-em-13-capitais-confira-as-regras/",
-        "id": 14
-    },
-    {
-        "category": "Legislação",
-        "title": "Decreto regulamenta créditos fiscais do Presiq para indústria química",
-        "summary": "Programa prevê até R$ 3 bilhões anuais em renúncias fiscais entre 2027 e 2031, com créditos para insumos e investimentos.\n              Leia mais em https://www.contabeis.com.br/no...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81480/decreto-regulamenta-creditos-fiscais-do-presiq-para-industria-quimica/",
         "id": 15
     },
     {
