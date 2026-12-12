@@ -1,11 +1,43 @@
 [
     {
+        "category": "Fiscal",
+        "title": "Como pagar prestadores PJ: nota fiscal, impostos e prazos",
+        "summary": "Foto: FIN / Unsplash · Licença UnsplashVeja como conferir a nota fiscal, identificar retenções, calcular o valor líquido e organizar os prazos de pagamento de prestadores de serviç...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81724/como-pagar-prestadores-pj-nota-fiscal-impostos-e-prazos/",
+        "id": 1
+    },
+    {
+        "category": "Contábil",
+        "title": "Exame CFC 2026.3 será aplicado neste domingo (13)",
+        "summary": "Foto: Nguyen Dang Hoang Nhu / Unsplash · Licença UnsplashConfira horários, regras, documentos permitidos e datas do cronograma do Exame de Suficiência.\n              Leia mais em h...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81705/exame-cfc-2026-3-sera-aplicado-neste-domingo-13/",
+        "id": 2
+    },
+    {
+        "category": "Dicas",
+        "title": "13º de afastados pelo INSS: quem paga o benefício?",
+        "summary": "Empresa e INSS dividem o pagamento do 13º salário conforme o período trabalhado e o tempo de afastamento. Entenda as regras.\n              Leia mais em https://www.contabeis.com.br...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81701/13o-de-afastados-pelo-inss-quem-paga-o-beneficio/",
+        "id": 3
+    },
+    {
+        "category": "Reforma Tributária",
+        "title": "Reforma tributária: menos de 12% das empresas concluíram a análise de impacto financeiro",
+        "summary": "Estudos apontam avanços e desafios na preparação para a Reforma Tributária, com contratos, créditos e sistemas entre as prioridades.\n              Leia mais em https://www.contabei...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
+        "id": 4
+    },
+    {
         "category": "Dicas",
         "title": "Split payment: prepare sistemas e capital de giro",
         "summary": "O split payment poderá ser usado de forma opcional em 2027. Veja como antecipar ajustes de sistemas, simulações e decisões sobre capital de giro.\n              Leia mais em https:/...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81699/split-payment-prepare-sistemas-e-capital-de-giro/",
-        "id": 1
+        "id": 5
     },
     {
         "category": "Dicas",
@@ -13,7 +45,7 @@
         "summary": "Dirbi 2027 terá 38 novos itens obrigatórios, incluindo incentivos regionais, benefícios à inovação e regimes especiais adaptados à CBS.\n              Leia mais em https://www.conta...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81735/dirbi-2027-tera-38-novos-itens-a-partir-de-janeiro/",
-        "id": 2
+        "id": 6
     },
     {
         "category": "Dicas",
@@ -21,7 +53,7 @@
         "summary": "Foto: engin akyurt / Unsplash · Licença UnsplashDecreto 13.200/2026 estende até 31 de dezembro a redução de PIS/Cofins e Cide sobre combustíveis e mantém subvenção ao etanol.\n     ...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81734/gasolina-e-etanol-seguem-com-tributos-federais-reduzidos/",
-        "id": 3
+        "id": 7
     },
     {
         "category": "Dicas",
@@ -29,7 +61,7 @@
         "summary": "Refis 2026 de Mato Grosso do Sul permite regularizar EFD e outras obrigações fiscais sem multa por atraso, conforme condições do decreto.\n              Leia mais em https://www.con...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81733/ms-dispensa-multa-por-efd-atrasada-entregue-ate-15-de-dezembro/",
-        "id": 4
+        "id": 8
     },
     {
         "category": "Dicas",
@@ -37,7 +69,7 @@
         "summary": "Programa oferece descontos de até 90% em multas e juros e permite parcelamento de débitos em até 60 vezes.\n              Leia mais em https://www.contabeis.com.br/noticias/81739/ms...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81739/ms-sanciona-refis-2026-para-icms-e-itcd/",
-        "id": 5
+        "id": 9
     },
     {
         "category": "Dicas",
@@ -45,7 +77,7 @@
         "summary": "Decisão valida regras da Lei de Liberdade Econômica; escritórios, consultorias e lojas podem ser dispensados, conforme CNAE e normas locais.\n              Leia mais em https://www....",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81732/stf-confirma-dispensa-de-alvara-para-atividades-de-baixo-risco/",
-        "id": 6
+        "id": 10
     },
     {
         "category": "Fiscal",
@@ -53,7 +85,7 @@
         "summary": "Cerca de 1.750 contribuintes devem corrigir divergências entre DIMP e PGDAS até 15 de dezembro.\n              Leia mais em https://www.contabeis.com.br/noticias/81728/sefaz-se-praz...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81728/sefaz-se-prazo-da-malha-fiscal-termina-dia-15/",
-        "id": 7
+        "id": 11
     },
     {
         "category": "Fiscal",
@@ -61,7 +93,7 @@
         "summary": "CPC 06 determina que valores vinculados ao faturamento ficam fora do passivo, mas parcelas fixas e pagamentos atrelados a índices entram no cálculo.\n              Leia mais em http...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81731/aluguel-variavel-sobre-vendas-entra-no-passivo-de-arrendamento/",
-        "id": 8
+        "id": 12
     },
     {
         "category": "Dicas",
@@ -69,7 +101,7 @@
         "summary": "Parada pode causar instabilidades na emissão de NF-e; SVC-AN será alternativa durante a indisponibilidade.\n              Leia mais em https://www.contabeis.com.br/noticias/81727/se...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81727/sefaz-sp-faz-manutencao-na-nf-e-nesta-sexta-11/",
-        "id": 9
+        "id": 13
     },
     {
         "category": "Dicas",
@@ -77,7 +109,7 @@
         "summary": "Ajuste SINIEF 42/2026 altera procedimento de correção de NF-e identificada na entrega e mantém prazo de 168 horas.\n              Leia mais em https://www.contabeis.com.br/noticias/...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81730/nf-e-confaz-atualiza-regra-para-corrigir-erros-na-entrega/",
-        "id": 10
+        "id": 14
     },
     {
         "category": "Dicas",
@@ -85,38 +117,6 @@
         "summary": "Confaz permite que estados dispensem a escrituração de NFCom emitidas na substituição dos modelos 21 e 22.\n              Leia mais em https://www.contabeis.com.br/noticias/81721/nf...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81721/nfcom-confaz-dispensa-escrituracao-na-migracao/",
-        "id": 11
-    },
-    {
-        "category": "Dicas",
-        "title": "NF-e no lugar da NFC-e terá limite de R$ 200 mil",
-        "summary": "Ajuste SINIEF 41/2026 regulamenta o DANFE Simplificado Tipo 2 para operações abaixo de R$ 200 mil e prevê cancelamento por substituição.\n              Leia mais em https://www.cont...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81723/nf-e-no-lugar-da-nfc-e-tera-limite-de-r-200-mil/",
-        "id": 12
-    },
-    {
-        "category": "Reforma Tributária",
-        "title": "CBS em 2027: CNS pede ao STF respeito à noventena",
-        "summary": "CNS pede prazo de 90 dias após a publicação da norma que fixa a alíquota da CBS. Entenda a discussão constitucional e o que depende de decisão do STF.\n              Leia mais em ht...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81718/cbs-em-2027-cns-pede-ao-stf-respeito-a-noventena/",
-        "id": 13
-    },
-    {
-        "category": "Dicas",
-        "title": "PGFN muda atendimento com nova Portaria",
-        "summary": "Portaria PGFN/MF nº 3.603/2026 altera regras de atendimento, protocolos e prioridades.\n              Leia mais em https://www.contabeis.com.br/noticias/81719/pgfn-muda-atendimento-...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81719/pgfn-muda-atendimento-com-nova-portaria/",
-        "id": 14
-    },
-    {
-        "category": "Fiscal",
-        "title": "ANP terá acesso a notas fiscais de empresas reguladas",
-        "summary": "Lei Complementar 241/2026 condiciona autorizações ao compartilhamento de NF-e, NFC-e e CT-e e prevê cruzamento de dados fiscais.\n              Leia mais em https://www.contabeis.co...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81720/anp-tera-acesso-a-notas-fiscais-de-empresas-reguladas/",
         "id": 15
     },
     {
