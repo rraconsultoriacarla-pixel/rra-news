@@ -1,11 +1,75 @@
 [
     {
         "category": "Dicas",
+        "title": "Trabalhar na véspera de Natal gera folga ou pagamento extra?",
+        "summary": "Dia 24 de dezembro não é feriado e não garante compensação automática; veja regras para jornada, banco de horas e trabalho após a meia-noite.\n              Leia mais em https://www...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81308/trabalhar-na-vespera-de-natal-gera-folga-ou-pagamento-extra/",
+        "id": 1
+    },
+    {
+        "category": "Legislação",
+        "title": "Decreto nº 13.219 fixa salário mínimo de 2027 em R$ 1.743 e define dois valores por hora",
+        "summary": "Decreto fixa o salário mínimo de 2027 em R$ 1.743 por mês e R$ 58,10 por dia. Piso por hora muda em 16 de dezembro com a troca do divisor de 210 para 200.\n              Leia mais e...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81995/decreto-no-13-219-fixa-salario-minimo-de-2027-em-r-1-743-e-define-dois-valores-por-hora/",
+        "id": 2
+    },
+    {
+        "category": "Dicas",
+        "title": "Presente de Natal para funcionários gera encargos?",
+        "summary": "Cestas, cartões-presente e pagamentos em dinheiro têm tratamentos diferentes. Entenda quando o benefício pode gerar INSS, FGTS e Imposto de Renda.\n              Leia mais em https:...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/80752/presente-de-natal-para-funcionarios-gera-encargos/",
+        "id": 3
+    },
+    {
+        "category": "Contábil",
+        "title": "Contabilidade em 2027: desafios e oportunidades",
+        "summary": "Marcelo Voigt aborda planejamento, inovação e mudanças para empresas contábeis\n              Leia mais em https://www.contabeis.com.br/noticias/81279/contabilidade-em-2027-desafios...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81279/contabilidade-em-2027-desafios-e-oportunidades/",
+        "id": 4
+    },
+    {
+        "category": "Fiscal",
+        "title": "Fim de ano exige atenção das empresas a direitos trabalhistas e prazos",
+        "summary": "13º salário, férias, FGTS e reajustes coletivos estão entre as obrigações que contadores e profissionais de Departamento Pessoal devem acompanhar no encerramento do ano.\n          ...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81323/fim-de-ano-exige-atencao-das-empresas-a-direitos-trabalhistas-e-prazos/",
+        "id": 5
+    },
+    {
+        "category": "Dicas",
+        "title": "Véspera de Natal: bancos, Correios e comércio abrem dia 24?",
+        "summary": "Véspera de Natal não é feriado; bancos podem adotar horário especial, enquanto Correios e comércio têm funcionamento variável em 24 de dezembro.\n              Leia mais em https://...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81306/vespera-de-natal-bancos-correios-e-comercio-abrem-dia-24/",
+        "id": 6
+    },
+    {
+        "category": "Dicas",
+        "title": "Recesso de fim de ano: empresa pode convocar funcionários?",
+        "summary": "Recesso não é previsto na CLT como direito obrigatório. Entenda quando a empresa pode manter equipes trabalhando e quais são os limites para convocar empregados.\n              Leia...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/80607/recesso-de-fim-de-ano-empresa-pode-convocar-funcionarios/",
+        "id": 7
+    },
+    {
+        "category": "Dicas",
+        "title": "Recesso 2026: filmes, livros e séries para empresários",
+        "summary": "Confira 9 filmes, livros e séries sobre empreendedorismo, liderança, finanças e gestão para aproveitar o recesso de fim de ano.\n              Leia mais em https://www.contabeis.com...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81452/recesso-2026-filmes-livros-e-series-para-empresarios/",
+        "id": 8
+    },
+    {
+        "category": "Dicas",
         "title": "IA muda carreira dos jovens: veja profissões em alta",
         "summary": "Inteligência artificial muda a preparação dos jovens para o mercado; tecnologia, dados, segurança, saúde e sustentabilidade ganham espaço.\n              Leia mais em https://www.co...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81303/ia-muda-carreira-dos-jovens-veja-profissoes-em-alta/",
-        "id": 1
+        "id": 9
     },
     {
         "category": "Reforma Tributária",
@@ -13,7 +77,7 @@
         "summary": "Resolução CGSN nº 199 define quando empresas do Simples devem ajustar IBS e CBS e como apurar os tributos enquanto faltarem dados de receita e folha em 2027.\n              Leia mai...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/",
-        "id": 2
+        "id": 10
     },
     {
         "category": "Dicas",
@@ -21,7 +85,7 @@
         "summary": "Saiba quais verbas rescisórias são devidas no fim do ano, como ficam o 13º salário, as férias, o FGTS e o aviso prévio.\n              Leia mais em https://www.contabeis.com.br/noti...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/80608/demissao-no-fim-do-ano-veja-os-direitos-do-trabalhador/",
-        "id": 3
+        "id": 11
     },
     {
         "category": "Dicas",
@@ -29,7 +93,7 @@
         "summary": "Entenda como funciona a reanálise de benefício do INSS negado, em quais situações pode ser solicitada e o que observar para buscar nova avaliação.\n              Leia mais em https:...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81295/inss-negou-o-beneficio-agora-existe-uma-nova-chance-de-reanalise/",
-        "id": 4
+        "id": 12
     },
     {
         "category": "Dicas",
@@ -37,7 +101,7 @@
         "summary": "Confira 6 pontos para organizar as finanças, revisar tributos e planejar as metas da empresa para 2027.\n              Leia mais em https://www.contabeis.com.br/noticias/81451/fim-d...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81451/fim-de-ano-como-preparar-a-empresa-para-2027/",
-        "id": 5
+        "id": 13
     },
     {
         "category": "Dicas",
@@ -45,7 +109,7 @@
         "summary": "Ceia de Natal para seis pessoas custa a partir de R$ 353,28 em 2026. Apesar da queda anual de 2,2%, os preços acumulam alta de 12,7% desde 2024.\n              Leia mais em https://...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81524/ceia-de-natal-fica-mais-cara-em-2026-veja-itens-com-maior-alta/",
-        "id": 6
+        "id": 14
     },
     {
         "category": "Dicas",
@@ -53,150 +117,86 @@
         "summary": "Segunda parcela do 13º salário deve ser antecipada em 2026, pois o prazo legal cai em um domingo. Confira as datas e regras.\n              Leia mais em https://www.contabeis.com.br...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/80406/13o-salario-empresas-podem-pagar-depois-do-dia-20-de-dezembro/",
-        "id": 7
-    },
-    {
-        "category": "Dicas",
-        "title": "Planejamento 2027: 5 análises essenciais para as empresas",
-        "summary": "Veja como avaliar finanças, custos, tributos, mercado e riscos para definir metas e preparar a empresa para 2027.\n              Leia mais em https://www.contabeis.com.br/noticias/8...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81450/planejamento-2027-5-analises-essenciais-para-as-empresas/",
-        "id": 8
-    },
-    {
-        "category": "Dicas",
-        "title": "Férias coletivas: regras, prazos e pagamento previstos na CLT",
-        "summary": "Entenda quem pode entrar em férias coletivas, os prazos de comunicação, como funciona o pagamento e quais regras a empresa deve cumprir.\n              Leia mais em https://www.cont...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81301/ferias-coletivas-regras-prazos-e-pagamento-previstos-na-clt/",
-        "id": 9
-    },
-    {
-        "category": "Contábil",
-        "title": "Fechamento contábil de 2026: checklist para contadores",
-        "summary": "Conciliações, estoques, provisões e obrigações fiscais estão entre os pontos que contadores devem revisar antes de fechar o balanço de 2026.\n              Leia mais em https://www....",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/80405/fechamento-contabil-de-2026-checklist-para-contadores/",
-        "id": 10
-    },
-    {
-        "category": "Dicas",
-        "title": "IA na sombra: riscos e oportunidades para empresas",
-        "summary": "Entenda os riscos da IA na sombra, os desafios para a segurança da informação e como empresas podem orientar o uso responsável da tecnologia.\n              Leia mais em https://www...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81407/ia-na-sombra-riscos-e-oportunidades-para-empresas/",
-        "id": 11
-    },
-    {
-        "category": "Dicas",
-        "title": "Cesta de Natal 2026: o que a empresa pode oferecer aos funcionários?",
-        "summary": "Veja quais produtos podem compor a cesta de Natal, quando o benefício é obrigatório e quais cuidados trabalhistas devem ser observados.\n              Leia mais em https://www.conta...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81322/cesta-de-natal-2026-o-que-a-empresa-pode-oferecer-aos-funcionarios/",
-        "id": 12
-    },
-    {
-        "category": "Dicas",
-        "title": "Feriados de fim de ano: veja quais datas garantem folga",
-        "summary": "Natal e Ano-Novo cairão em sextas-feiras, mas as vésperas não são feriados. Veja as regras para folgas e trabalho no fim de 2026.\n              Leia mais em https://www.contabeis.c...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81286/feriados-de-fim-de-ano-veja-quais-datas-garantem-folga/",
-        "id": 13
-    },
-    {
-        "category": "Reforma Tributária",
-        "title": "Toffoli homologa acordo e adia cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março",
-        "summary": "Decisão de Dias Toffoli fixa 1º de março de 2027 para a nova cobrança e mantém as regras atuais em janeiro e fevereiro. O acordo segue para exame do Plenário.\n              Leia ma...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
-        "id": 14
-    },
-    {
-        "category": "Dicas",
-        "title": "Balanço de 2026: mudanças que afetam empresas e trabalhadores",
-        "summary": "Veja as principais mudanças tributárias e trabalhistas de 2026, do IR zero até R$ 5 mil à adaptação à reforma tributária e às regras para 2027.\n              Leia mais em https://w...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/",
         "id": 15
     },
     {
         "category": "Dicas",
-        "title": "Abono salarial: ainda há milhões esquecidos e prazo termina dia 30",
-        "summary": "Quase 240 mil trabalhadores ainda não retiraram o benefício de 2026. Veja quem tem direito, como consultar e onde receber\nO post Abono salarial: ainda há milhões esquecidos e prazo...",
+        "title": "Compras pela internet disparam no Natal e crescem oito vezes mais que nas lojas físicas",
+        "summary": "Levantamento da Visa aponta alta de 21,2% nos gastos do comércio eletrônico brasileiro durante a temporada de festas\nO post Compras pela internet disparam no Natal e crescem oito v...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/abono-salarial-ainda-ha-milhoes-esquecidos-e-prazo-termina-dia-30/",
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/compras-pela-internet-disparam-no-natal-e-crescem-oito-vezes-mais-que-nas-lojas-fisicas/",
         "id": 16
     },
     {
         "category": "Dicas",
-        "title": "Vale-alimentação e refeição: governo testa novo portal",
-        "summary": "Ministério do Trabalho abre inscrições para selecionar seis empresas que participarão do projeto-piloto do Portal do PAT\nO post Vale-alimentação e refeição: governo testa novo port...",
+        "title": "Inflação deve continuar pesando no bolso em 2027. O que pode ficar mais caro?",
+        "summary": "Prévia da inflação encerrou dezembro com alta acumulada de 5,1% em 12 meses\nO post Inflação deve continuar pesando no bolso em 2027. O que pode ficar mais caro? apareceu primeiro e...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/vale-alimentacao-e-refeicao-governo-testa-novo-portal/",
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/inflacao-deve-continuar-pesando-no-bolso-em-2027-o-que-pode-ficar-mais-caro/",
         "id": 17
     },
     {
         "category": "Dicas",
-        "title": "Pix em 2027: o que muda de verdade?",
-        "summary": "Boatos sobre cobrança de impostos nas transferências voltaram a circular nas redes sociais\nO post Pix em 2027: o que muda de verdade? apareceu primeiro em Jornal Contábil....",
+        "title": "Suas notas de R$ 50, R$ 100 e R$ 200 podem sair de circulação? Confira!",
+        "summary": "Projeto de lei nº 6.814/2026 propõe retirar gradualmente as cédulas de circulação. \nO post Suas notas de R$ 50, R$ 100 e R$ 200 podem sair de circulação? Confira! apareceu primeiro...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/pix-em-2027-o-que-muda-de-verdade/",
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/suas-notas-de-r-50-r-100-e-r-200-podem-sair-de-circulacao-confira/",
         "id": 18
     },
     {
         "category": "Dicas",
-        "title": "Como uma pequena empresa oferece troca de cripto sem equipe de TI",
-        "summary": "Muitas startups e pequenas empresas online já têm clientes que guardam cripto, e o próximo passo lógico é adicionar uma função de troca. Para uma empresa sem desenvolvedores, a res...",
+        "title": "Prazo para emissão de notas fiscais é prorrogado para março de 2027",
+        "summary": "Ato Conjunto RFB/CGIBS nº 27 altera o cronograma de obrigatoriedade dos documentos fiscais eletrônicos; mudança também alcança empresas do Simples Nacional.\nO post Prazo para emiss...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/trocas-criptomoedas-sem-equipe-ti/",
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/prazo-para-emissao-de-notas-fiscais-e-prorrogado-para-marco-de-2027/",
         "id": 19
     },
     {
         "category": "Reforma Tributária",
-        "title": "Reforma Tributária: dois meses extras podem evitar erros fiscais nas empresas?",
-        "summary": "Adiamento da cobrança efetiva para março de 2027 abre uma nova janela de preparação, mas empresas não devem abandonar os ajustes em sistemas, notas fiscais e cadastros tributários\n...",
+        "title": "Cashback da reforma tributária: quem recebe e a partir de quando",
+        "summary": "Famílias de baixa renda terão parte do imposto de volta nas compras feitas a partir de março de 2027. Em contas como luz e água, a devolução da CBS pode chegar a 100%.\nO post Cashb...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/reforma-tributaria-dois-meses-extras-podem-evitar-erros-fiscais-nas-empresas/",
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/cashback-da-reforma-tributaria-quem-recebe-2027/",
         "id": 20
     },
     {
-        "category": "Fiscal",
-        "title": "MEI terá dívidas perdoadas a partir de janeiro, mas com condições",
-        "summary": "PGFN fará o cancelamento automático de débitos previdenciários vencidos até 13 de outubro de 2026\nO post MEI terá dívidas perdoadas a partir de janeiro, mas com condições apareceu ...",
+        "category": "Dicas",
+        "title": "Salário mínimo de 2027 será de R$ 1.743. Aumento foi de 7,51%",
+        "summary": "Novo valor começa a valer em 1º de janeiro e altera o cálculo de benefícios do INSS, pagamentos trabalhistas e contribuições \nO post Salário mínimo de 2027 será de R$ 1.743. Aument...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/mei-tera-dividas-perdoadas-a-partir-de-janeiro-mas-com-condicoes/",
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/salario-minimo-de-2027-sera-de-r-1-743-aumento-foi-de-751/",
         "id": 21
     },
     {
-        "category": "Reforma Tributária",
-        "title": "Reforma Tributária: 6 controles que sua empresa precisa revisar agora",
-        "summary": "Entrada da CBS e do IBS exige revisão de cadastros, documentos fiscais, créditos e conciliações\nO post Reforma Tributária: 6 controles que sua empresa precisa revisar agora aparece...",
+        "category": "Dicas",
+        "title": "Como o Bitcoin passou dos fóruns de tecnologia aos pregões de Wall Street",
+        "summary": "Em outubro de 2008, poucas semanas depois da quebra do banco americano Lehman Brothers, um documento de nove páginas começou a circular entre participantes de uma lista de discussã...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/reforma-tributaria-6-controles-que-sua-empresa-precisa-revisar-agora/",
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/como-o-bitcoin-passou-dos-foruns-de-tecnologia-aos-pregoes-de-wall-street/",
         "id": 22
     },
     {
         "category": "Dicas",
-        "title": "Licença paternidade dobra em janeiro. O que muda na sua rotina?",
-        "summary": "Nova lei amplia o afastamento de cinco para dez dias a partir de 2027, cria o salário-paternidade e estabelece novas regras\nO post Licença paternidade dobra em janeiro. O que muda ...",
+        "title": "Empresa pode mudar a escala dos funcionários nas festas de fim de ano?",
+        "summary": "Nova escala 5x2 garante dois dias de descanso semanal e exige atenção das empresas ao organizar horários especiais para Natal e Ano-Novo\nO post Empresa pode mudar a escala dos func...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/licenca-paternidade-dobra-em-janeiro-o-que-muda-na-sua-rotina/",
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/empresa-pode-mudar-a-escala-dos-funcionarios-nas-festas-de-fim-de-ano/",
         "id": 23
     },
     {
         "category": "Dicas",
-        "title": "O “efeito Black Friday” estendido: quando o desconto de fim de ano vira prejuízo silencioso",
-        "summary": "Como a maratona de promoções entre novembro e dezembro infla o volume de vendas, mas corrói o caixa das empresas que entram na guerra de preços sem olhar para a margem real. \nO pos...",
+        "title": "Jovem aprendiz bate recorde: empresas precisam conferir as cotas",
+        "summary": "Brasil chegou a 747,5 mil contratos em outubro de 2026. Empresas devem observar a obrigação prevista na CLT\nO post Jovem aprendiz bate recorde: empresas precisam conferir as cotas ...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/o-efeito-black-friday-estendido-quando-o-desconto-de-fim-de-ano-vira-prejuizo-silencioso/",
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/jovem-aprendiz-bate-recorde-empresas-precisam-conferir-as-cotas/",
         "id": 24
     },
     {
         "category": "Dicas",
-        "title": "Split Payment: Fisco publica novas regras técnicas para o sistema",
-        "summary": "Documentos detalham a integração, a segurança e o funcionamento do mecanismo que fará o recolhimento automático de IBS e CBS nas operações comerciais\nO post Split Payment: Fisco pu...",
+        "title": "Autônomos: campanha alerta para riscos de ficar sem INSS",
+        "summary": "Iniciativa busca alcançar quase 40 milhões de trabalhadores informais e mostrar que a contribuição previdenciária garante proteção em situações que vão além da aposentadoria.\nO pos...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/split-payment-fisco-publica-novas-regras-tecnicas-para-o-sistema/",
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/autonomos-campanha-alerta-para-riscos-de-ficar-sem-inss/",
         "id": 25
     },
     {
