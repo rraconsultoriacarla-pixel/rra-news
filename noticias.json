@@ -1,11 +1,35 @@
 [
     {
         "category": "Dicas",
+        "title": "Documentos fiscais: o que guardar e por quanto tempo?",
+        "summary": "Foto: Wesley Tingey / Unsplash · Licença UnsplashEmpresas devem conservar notas fiscais, arquivos XML, livros contábeis e comprovantes; prazo varia conforme o documento e a obrigaç...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81545/documentos-fiscais-o-que-guardar-e-por-quanto-tempo/",
+        "id": 1
+    },
+    {
+        "category": "Dicas",
+        "title": "CNPJ baixado, inapto, nulo ou ativo? Entenda as diferenças",
+        "summary": "Situação cadastral indica se a inscrição da empresa está ativa, irregular ou encerrada; veja o que cada status significa e como consultar o registro.\n              Leia mais em htt...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81325/cnpj-baixado-inapto-nulo-ou-ativo-entenda-as-diferencas/",
+        "id": 2
+    },
+    {
+        "category": "Dicas",
+        "title": "Apenas 5% se dizem preparados para se aposentar, aponta pesquisa",
+        "summary": "Pesquisa mostra que 95% ainda não têm recursos suficientes para a aposentadoria. Veja como identificar a diferença entre renda esperada e necessária.\n              Leia mais em htt...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81312/apenas-5-se-dizem-preparados-para-se-aposentar-aponta-pesquisa/",
+        "id": 3
+    },
+    {
+        "category": "Dicas",
         "title": "Fechamento de caixa: 7 conferências para fazer em dezembro",
         "summary": "Foto: Towfiqu barbhuiya / Unsplash · Licença UnsplashAntes de encerrar 2026, empresários devem conferir saldos, recebimentos, pagamentos e estoque para identificar pendências e pla...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81141/fechamento-de-caixa-7-conferencias-para-fazer-em-dezembro/",
-        "id": 1
+        "id": 4
     },
     {
         "category": "Contábil",
@@ -13,7 +37,7 @@
         "summary": "Revisão de documentos, planejamento tributário, fluxo de caixa e obrigações fiscais ajudam pequenas e médias empresas a começar o ano com as contas organizadas.\n              Leia ...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81457/contabilidade-para-pmes-o-que-organizar-antes-de-2027/",
-        "id": 2
+        "id": 5
     },
     {
         "category": "Dicas",
@@ -21,7 +45,7 @@
         "summary": "Veja quais cadastros, certidões e listas públicas consultar antes de contratar fornecedores e como interpretar corretamente os resultados.\n              Leia mais em https://www.co...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81311/fornecedores-listas-publicas-para-consultar-antes-de-contratar/",
-        "id": 3
+        "id": 6
     },
     {
         "category": "Dicas",
@@ -29,7 +53,7 @@
         "summary": "CLT permite que o empregador defina o período de férias, inclusive no fim do ano, mas exige aviso prévio e cumprimento de regras.\n              Leia mais em https://www.contabeis.c...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81149/empresa-pode-escolher-quando-o-funcionario-tira-ferias/",
-        "id": 4
+        "id": 7
     },
     {
         "category": "Dicas",
@@ -37,7 +61,7 @@
         "summary": "Guia Salarial 2027 aponta cargos em alta, salários de até R$ 93,5 mil e habilidades valorizadas em Contabilidade, Tecnologia e outras áreas.\n              Leia mais em https://www....",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81456/profissoes-em-alta-em-2027-veja-areas-com-salarios-de-ate-r-93-5-mil/",
-        "id": 5
+        "id": 8
     },
     {
         "category": "Dicas",
@@ -45,7 +69,7 @@
         "summary": "Entenda por que o trabalho temporário exige intermediação de empresa registrada e quais contratos podem ser feitos diretamente pelo empregador.\n              Leia mais em https://w...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81310/empresa-pode-contratar-trabalhador-temporario-diretamente/",
-        "id": 6
+        "id": 9
     },
     {
         "category": "Dicas",
@@ -53,7 +77,7 @@
         "summary": "Demonstrativo reúne bens, direitos e obrigações do negócio e ajuda empresários a analisar a situação financeira e tomar decisões.\n              Leia mais em https://www.contabeis.c...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81154/balanco-patrimonial-entenda-como-avaliar-a-empresa/",
-        "id": 7
+        "id": 10
     },
     {
         "category": "Dicas",
@@ -61,7 +85,7 @@
         "summary": "Compensação de jornada pode permitir folgas durante o recesso, mas depende das regras legais, do acordo aplicável e do saldo disponível do trabalhador.\n              Leia mais em h...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81455/banco-de-horas-no-fim-do-ano-permite-folgar-no-natal-e-ano-novo/",
-        "id": 8
+        "id": 11
     },
     {
         "category": "Reforma Tributária",
@@ -69,7 +93,7 @@
         "summary": "Novo leiaute do DANFE passa a apresentar IBS, CBS e Imposto Seletivo. Entenda os campos incluídos e o que empresas devem conferir.\n              Leia mais em https://www.contabeis....",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
-        "id": 9
+        "id": 12
     },
     {
         "category": "Dicas",
@@ -77,7 +101,7 @@
         "summary": "Empresas devem revisar contratos, benefícios e cadastro no PAT antes do fim do ano. Veja o que mudou no vale-alimentação, vale-refeição e cesta básica.\n              Leia mais em h...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81374/va-vr-e-cesta-basica-regras-para-empresas-no-fim-do-ano/",
-        "id": 10
+        "id": 13
     },
     {
         "category": "Fiscal",
@@ -85,7 +109,7 @@
         "summary": "Planejamento de compras, controle de validade e análise das vendas ajudam empresas a evitar mercadorias paradas e prejuízos durante o recesso.\n              Leia mais em https://ww...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81454/estoque-no-fim-do-ano-como-evitar-perdas-e-reduzir-desperdicios/",
-        "id": 11
+        "id": 14
     },
     {
         "category": "Reforma Tributária",
@@ -93,30 +117,6 @@
         "summary": "Receita reabre o ambiente Beta da CBS em 4 de janeiro. Confira onde simular pagamentos, testar a apuração e preparar os sistemas antes da cobrança em março.\n              Leia mais...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/",
-        "id": 12
-    },
-    {
-        "category": "Dicas",
-        "title": "Simples Nacional: discussão do PLP 108/21 sobre os tetos fica para 2027, diz Motta",
-        "summary": "Motta indica que a Câmara retomará em 2027 a discussão dos limites do Simples. Veja o que prevê o parecer e quais valores considerar no planejamento de janeiro.\n              Leia ...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81997/simples-nacional-discussao-do-plp-108-21-sobre-os-tetos-fica-para-2027-diz-motta/",
-        "id": 13
-    },
-    {
-        "category": "Dicas",
-        "title": "Trabalhar na véspera de Natal gera folga ou pagamento extra?",
-        "summary": "Dia 24 de dezembro não é feriado e não garante compensação automática; veja regras para jornada, banco de horas e trabalho após a meia-noite.\n              Leia mais em https://www...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81308/trabalhar-na-vespera-de-natal-gera-folga-ou-pagamento-extra/",
-        "id": 14
-    },
-    {
-        "category": "Legislação",
-        "title": "Decreto nº 13.219 fixa salário mínimo de 2027 em R$ 1.743 e define dois valores por hora",
-        "summary": "Decreto fixa o salário mínimo de 2027 em R$ 1.743 por mês e R$ 58,10 por dia. Piso por hora muda em 16 de dezembro com a troca do divisor de 210 para 200.\n              Leia mais e...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81995/decreto-no-13-219-fixa-salario-minimo-de-2027-em-r-1-743-e-define-dois-valores-por-hora/",
         "id": 15
     },
     {
