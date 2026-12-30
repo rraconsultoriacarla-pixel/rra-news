@@ -1,11 +1,67 @@
 [
     {
         "category": "Legislação",
+        "title": "Benefícios trabalhistas: descubra os 10 mais oferecidos em 2026",
+        "summary": "Vale-transporte e alimentação lideram os benefícios trabalhistas mais citados em vagas de emprego; veja o ranking e compare com as preferências dos profissionais.\n              Lei...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81370/beneficios-trabalhistas-descubra-os-10-mais-oferecidos-em-2026/",
+        "id": 1
+    },
+    {
+        "category": "Fiscal",
+        "title": "Nota fiscal: veja o que muda para empresas em 2027",
+        "summary": "Reforma Tributária altera prazos e exigências para emissão de notas fiscais. Veja o que empresas devem revisar antes da virada do ano.\n              Leia mais em https://www.contab...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/",
+        "id": 2
+    },
+    {
+        "category": "Dicas",
+        "title": "ASO de retorno ao trabalho é obrigatório?",
+        "summary": "Entenda quando o ASO de retorno ao trabalho deve ser realizado após afastamento por saúde e quais cuidados empresas e profissionais de RH precisam observar.\n              Leia mais...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81297/aso-de-retorno-ao-trabalho-e-obrigatorio/",
+        "id": 3
+    },
+    {
+        "category": "Fiscal",
+        "title": "Impostos atrasados: veja o que pode acontecer com o CNPJ",
+        "summary": "Falta de pagamento de tributos pode gerar multas, juros, inscrição em dívida ativa, protesto e exclusão do Simples Nacional.\n              Leia mais em https://www.contabeis.com.br...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81460/impostos-atrasados-veja-o-que-pode-acontecer-com-o-cnpj/",
+        "id": 4
+    },
+    {
+        "category": "Contábil",
+        "title": "Contabilidade ganha destaque e oferece oportunidades em 2027",
+        "summary": "Guia Salarial 2027 aponta salários de até R$ 93.550 para CFOs e destaca competências e oportunidades para profissionais da contabilidade.\n              Leia mais em https://www.con...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81434/contabilidade-ganha-destaque-e-oferece-oportunidades-em-2027/",
+        "id": 5
+    },
+    {
+        "category": "Reforma Tributária",
+        "title": "Regime tributário: quem pode optar por cada modelo?",
+        "summary": "Entenda os limites de faturamento, as atividades permitidas e as regras para escolher entre Simples Nacional, Lucro Presumido e Lucro Real.\n              Leia mais em https://www.c...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81542/regime-tributario-quem-pode-optar-por-cada-modelo/",
+        "id": 6
+    },
+    {
+        "category": "Reforma Tributária",
+        "title": "Substituição tributária do ICMS: entenda como funciona e quando se aplica",
+        "summary": "A substituição tributária concentra o recolhimento do ICMS em um contribuinte da cadeia. Entenda quem paga, como calcular o imposto e qual é o papel da MVA e do CEST.\n             ...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://www.contabeis.com.br/noticias/81326/substituicao-tributaria-do-icms-entenda-como-funciona-e-quando-se-aplica/",
+        "id": 7
+    },
+    {
+        "category": "Legislação",
         "title": "Lei nº 15.601 entra em vigor e fixa FGTS de 2% a 6% no contrato de primeiro emprego",
         "summary": "Lei nº 15.601 define o FGTS no contrato de primeiro emprego e limita as vagas pela média da folha. Confira os percentuais e a exceção para MEI e Simples.\n              Leia mais em...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/82020/lei-no-15-601-entra-em-vigor-e-fixa-fgts-de-2-a-6-no-contrato-de-primeiro-emprego/",
-        "id": 1
+        "id": 8
     },
     {
         "category": "Legislação",
@@ -13,7 +69,7 @@
         "summary": "Foto: Sasun Bughdaryan / Unsplash · Licença UnsplashPesquisa com 500 brasileiros aponta os benefícios trabalhistas mais desejados para 2027, com destaque para plano de saúde, flexi...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81368/beneficios-trabalhistas-confira-os-mais-desejados-para-2027/",
-        "id": 2
+        "id": 9
     },
     {
         "category": "Dicas",
@@ -21,7 +77,7 @@
         "summary": "Conheça linhas como Pronampe, ProCred 360 e BNDES, além de alternativas bancárias para financiar o capital de giro no início de 2027.\n              Leia mais em https://www.contabe...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81543/credito-para-empresas-opcoes-para-reforcar-o-caixa-em-2027/",
-        "id": 3
+        "id": 10
     },
     {
         "category": "Dicas",
@@ -29,7 +85,7 @@
         "summary": "Marta Pierina aborda prioridades e decisões para uma trajetória profissional alinhada aos objetivos\n              Leia mais em https://www.contabeis.com.br/noticias/81366/carreira-...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81366/carreira-em-2027-escolhas-para-novos-resultados/",
-        "id": 4
+        "id": 11
     },
     {
         "category": "Fiscal",
@@ -37,7 +93,7 @@
         "summary": "Impostos, taxas e contribuições fazem parte do sistema tributário brasileiro, mas têm regras diferentes. Entenda os conceitos, conheça exemplos e veja o que muda com a Reforma Trib...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81459/tributos-impostos-taxas-e-contribuicoes-saiba-o-que-muda-de-um-para-outro/",
-        "id": 5
+        "id": 12
     },
     {
         "category": "Dicas",
@@ -45,7 +101,7 @@
         "summary": "Empresas familiares representam 90% dos negócios no Brasil, aponta o Sebrae. Veja os desafios da sucessão e como planejar a continuidade da gestão.\n              Leia mais em https...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81331/empresas-familiares-representam-90-dos-negocios-no-brasil-revela-sebrae/",
-        "id": 6
+        "id": 13
     },
     {
         "category": "Dicas",
@@ -53,7 +109,7 @@
         "summary": "Saiba para que serve a certidão negativa de débitos, quando ela é exigida e como emitir o documento para a empresa.\n              Leia mais em https://www.contabeis.com.br/noticias...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81544/certidao-negativa-importancia-e-como-emitir/",
-        "id": 7
+        "id": 14
     },
     {
         "category": "Dicas",
@@ -61,63 +117,79 @@
         "summary": "Entenda como escolher um novo escritório contábil, organizar documentos e fazer a transição sem perder o controle das obrigações da empresa.\n              Leia mais em https://www....",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://www.contabeis.com.br/noticias/81458/como-trocar-de-contador-veja-o-passo-a-passo-para-sua-empresa/",
-        "id": 8
+        "id": 15
     },
     {
-        "category": "Contábil",
-        "title": "Anuidade CFC 2027: confira os valores para pagamento em janeiro",
-        "summary": "Confira os valores da anuidade CFC 2027, os descontos de até 15% e os prazos para pagamento e adesão ao Domicílio Eletrônico.\n              Leia mais em https://www.contabeis.com.b...",
+        "category": "Dicas",
+        "title": "INSS começa a pagar benefícios em 25 de janeiro. Veja o calendário",
+        "summary": "Aposentados e pensionistas terão datas diferentes conforme o valor recebido e o número final do benefício\nO post INSS começa a pagar benefícios em 25 de janeiro. Veja o calendário ...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81333/anuidade-cfc-2027-confira-os-valores-para-pagamento-em-janeiro/",
-        "id": 9
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/inss-comeca-a-pagar-beneficios-em-25-de-janeiro-veja-o-calendario/",
+        "id": 16
+    },
+    {
+        "category": "Dicas",
+        "title": "Professor particular pode ser MEI em 2027? Veja como calcular o limite",
+        "summary": "Dez mensalidades por ano e aulas extras nas férias exigem planejamento para não ultrapassar o faturamento \nO post Professor particular pode ser MEI em 2027? Veja como calcular o li...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/professor-particular-pode-ser-mei-em-2027-veja-como-calcular-o-limite/",
+        "id": 17
+    },
+    {
+        "category": "Reforma Tributária",
+        "title": "Reforma Tributária: veja o que muda em janeiro e em março de 2027",
+        "summary": "Empresas terão novas exigências para documentos eletrônicos e apuração do Simples Nacional\nO post Reforma Tributária: veja o que muda em janeiro e em março de 2027 apareceu primeir...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/reforma-tributaria-veja-o-que-muda-em-janeiro-e-em-marco-de-2027/",
+        "id": 18
+    },
+    {
+        "category": "Dicas",
+        "title": "Pix terá novas regras para empréstimos e pagamentos em 2027",
+        "summary": "Bancos terão de reforçar informações sobre empréstimos, obter autorização dos clientes e oferecer mais controle sobre pagamentos\nO post Pix terá novas regras para empréstimos e pag...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/pix-tera-novas-regras-para-emprestimos-e-pagamentos-em-2027/",
+        "id": 19
+    },
+    {
+        "category": "Dicas",
+        "title": "Lista de casamento com Pix ou presentes físicos? Veja como escolher",
+        "summary": "Quem já tem a casa montada pode preferir cotas para a lua de mel. Para quem vai morar junto pela primeira vez, a entrega de produtos pode resolver parte da mudança.\nO post Lista de...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/lista-de-casamento-com-pix-ou-presentes-fisicos-veja-como-escolher/",
+        "id": 20
     },
     {
         "category": "Fiscal",
-        "title": "Empresa pode parcelar impostos atrasados? Veja as opções",
-        "summary": "Empresas podem negociar tributos em atraso com a Receita Federal e a PGFN; modalidades incluem parcelamento em até 60 vezes e transação com descontos.\n              Leia mais em ht...",
+        "title": "Retenção de impostos 2027: quem paga deve recolher",
+        "summary": "Nova norma da Receita Federal determina que documentos de cobrança informem valores brutos e tributos retidos; contratante deve pagar apenas o valor líquido\nO post Retenção de impo...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81546/empresa-pode-parcelar-impostos-atrasados-veja-as-opcoes/",
-        "id": 10
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/retencao-de-impostos-2027-quem-paga-deve-recolher/",
+        "id": 21
+    },
+    {
+        "category": "Reforma Tributária",
+        "title": "Reforma Tributária: falta de definições técnicas preocupa contadores",
+        "summary": "Entidades de tecnologia cobram soluções para falhas em sistemas, regras e ambientes de testes. Contadores também podem sentir os efeitos\nO post Reforma Tributária: falta de definiç...",
+        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/reforma-tributaria-falta-de-definicoes-tecnicas-preocupa-contadores/",
+        "id": 22
     },
     {
         "category": "Dicas",
-        "title": "Vai se aposentar em 2027? O maior erro pode estar nos seus documentos!",
-        "summary": "Vai pedir aposentadoria em 2027? Veja quais documentos e períodos de contribuição conferir para evitar problemas na análise do INSS.\n              Leia mais em https://www.contabei...",
+        "title": "MEI que passou do limite de faturamento pode voltar ao regime em janeiro?",
+        "summary": "Prazo para solicitar o reenquadramento termina em janeiro\nO post MEI que passou do limite de faturamento pode voltar ao regime em janeiro? apareceu primeiro em Jornal Contábil....",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81296/vai-se-aposentar-em-2027-o-maior-erro-pode-estar-nos-seus-documentos/",
-        "id": 11
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/mei-que-passou-do-limite-de-faturamento-pode-voltar-ao-regime-em-janeiro/",
+        "id": 23
     },
     {
-        "category": "Dicas",
-        "title": "Como organizar o planejamento da força de trabalho para 2027",
-        "summary": "Empresas devem relacionar contratações, produtividade e orçamento para definir o quadro de funcionários em 2027.\n              Leia mais em https://www.contabeis.com.br/noticias/81...",
+        "category": "Reforma Tributária",
+        "title": "IBS e CBS nas notas fiscais e as alíquotas que empresas devem informar em 2027",
+        "summary": "Receita Federal esclareceu como ficará o preenchimento dos documentos fiscais durante os dois primeiros meses do ano\nO post IBS e CBS nas notas fiscais e as alíquotas que empresas ...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81550/como-organizar-o-planejamento-da-forca-de-trabalho-para-2027/",
-        "id": 12
-    },
-    {
-        "category": "Dicas",
-        "title": "Inteligência artificial pode afetar entrada de jovens no trabalho",
-        "summary": "FMI estima que a inteligência artificial afetará 40% dos empregos no mundo e poderá dificultar o primeiro emprego e transformar a rotina contábil.\n              Leia mais em https:...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81320/inteligencia-artificial-pode-afetar-entrada-de-jovens-no-trabalho/",
-        "id": 13
-    },
-    {
-        "category": "Dicas",
-        "title": "Documentos fiscais: o que guardar e por quanto tempo?",
-        "summary": "Foto: Wesley Tingey / Unsplash · Licença UnsplashEmpresas devem conservar notas fiscais, arquivos XML, livros contábeis e comprovantes; prazo varia conforme o documento e a obrigaç...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81545/documentos-fiscais-o-que-guardar-e-por-quanto-tempo/",
-        "id": 14
-    },
-    {
-        "category": "Dicas",
-        "title": "CNPJ baixado, inapto, nulo ou ativo? Entenda as diferenças",
-        "summary": "Situação cadastral indica se a inscrição da empresa está ativa, irregular ou encerrada; veja o que cada status significa e como consultar o registro.\n              Leia mais em htt...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://www.contabeis.com.br/noticias/81325/cnpj-baixado-inapto-nulo-ou-ativo-entenda-as-diferencas/",
-        "id": 15
+        "sourceUrl": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-nas-notas-fiscais-e-as-aliquotas-que-empresas-devem-informar-em-2027/",
+        "id": 24
     },
     {
         "category": "Dicas",
@@ -125,78 +197,6 @@
         "summary": "Reajuste do salário mínimo aumenta a contribuição previdenciária dos microempreendedores; novos valores começam a valer na competência de janeiro\nO post Contribuição do MEI maior e...",
         "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
         "sourceUrl": "https://jornalcontabil.com.br/noticia/contribuicao-do-mei-maior-em-2027-veja-novo-valor-a-desembolsar/",
-        "id": 16
-    },
-    {
-        "category": "Contábil",
-        "title": "Anuidade CFC 2027 pode ser parcelada em até cinco vezes. Confira!",
-        "summary": "Resolução estabelece condições para dividir o pagamento, prevê juros e multa e determina quando o parcelamento pode ser cancelado\nO post Anuidade CFC 2027 pode ser parcelada em até...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/anuidade-cfc-2027-pode-ser-parcelada-em-ate-cinco-vezes-confira/",
-        "id": 17
-    },
-    {
-        "category": "Fiscal",
-        "title": "Aluguel de imóveis terá nota fiscal em 2027: veja quem precisa emitir",
-        "summary": "Nova regra da Reforma Tributária prevê emissão de NFS-e para determinadas locações. Prazo mudou para março\nO post Aluguel de imóveis terá nota fiscal em 2027: veja quem precisa emi...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/aluguel-de-imoveis-tera-nota-fiscal-em-2027-veja-quem-precisa-emitir/",
-        "id": 18
-    },
-    {
-        "category": "Reforma Tributária",
-        "title": "IBS e CBS: nova tabela inclui oito códigos de classificação tributária",
-        "summary": "Atualização publicada em dezembro traz novos enquadramentos para operações fiscais e exige atenção de contadores\nO post IBS e CBS: nova tabela inclui oito códigos de classificação ...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-nova-tabela-inclui-oito-codigos-de-classificacao-tributaria/",
-        "id": 19
-    },
-    {
-        "category": "Fiscal",
-        "title": "Feriados de 2027 trazem mudanças na rotina das empresas",
-        "summary": "Ano terá sete feriados em dias úteis e três aos sábados. Empresas precisam organizar escalas, folgas e pagamentos \nO post Feriados de 2027 trazem mudanças na rotina das empresas ap...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/feriados-de-2027-trazem-mudancas-na-rotina-das-empresas/",
-        "id": 20
-    },
-    {
-        "category": "Dicas",
-        "title": "Trabalhadores informais podem ficar sem proteção do INSS. O que fazer?",
-        "summary": "Campanha do governo busca ampliar o número de contribuintes e mostrar que a Previdência oferece proteção além da aposentadoria\nO post Trabalhadores informais podem ficar sem proteç...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/trabalhadores-informais-podem-ficar-sem-protecao-do-inss-o-que-fazer/",
-        "id": 21
-    },
-    {
-        "category": "Dicas",
-        "title": "Vai tirar o CRC? Esperar até janeiro pode cortar a anuidade de 2027 pela metade",
-        "summary": "Quem se registra ainda em 2026 paga R$ 374,50 no ano que vem. Já quem faz o pedido em janeiro paga R$ 187,25, mas a espera não serve para todo mundo\nO post Vai tirar o CRC? Esperar...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/tirar-o-crc-2026-ou-2027-anuidade/",
-        "id": 22
-    },
-    {
-        "category": "Dicas",
-        "title": "Crédito mais difícil em 2027. Como pequenas empresas podem se preparar",
-        "summary": "Pesquisa da Febraban aponta crescimento menor da carteira de crédito e aumento da preocupação com a inadimplência\nO post Crédito mais difícil em 2027. Como pequenas empresas podem ...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/credito-mais-dificil-em-2027-como-pequenas-empresas-podem-se-preparar/",
-        "id": 23
-    },
-    {
-        "category": "Reforma Tributária",
-        "title": "Reforma Tributária pode mudar o valor de contratos. É preciso rever acordos",
-        "summary": "Mudanças na carga tributária podem provocar redução ou aumento de preços, dependendo do perfil de cada fornecedor\nO post Reforma Tributária pode mudar o valor de contratos. É preci...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/reforma-tributaria-pode-mudar-o-valor-de-contratos-e-preciso-rever-acordos/",
-        "id": 24
-    },
-    {
-        "category": "Fiscal",
-        "title": "Retenção de impostos: nova norma exige atenção a partir de janeiro",
-        "summary": "IN RFB nº 2.356/2026 reúne regras de IRRF e CSLL em um único regulamento e exige revisão dos procedimentos de pagamento, conferência de notas fiscais e recolhimento\nO post Retenção...",
-        "content": "Detalhes completos sobre esta matéria podem ser acessados diretamente na fonte original. Esta notícia faz parte das atualizações diárias automatizadas do portal RRAnews para manter os profissionais informados sobre as mudanças nas áreas contábil e fiscal.",
-        "sourceUrl": "https://jornalcontabil.com.br/noticia/retencao-de-impostos-nova-norma-exige-atencao-a-partir-de-janeiro/",
         "id": 25
     },
     {
